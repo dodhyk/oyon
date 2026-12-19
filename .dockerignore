@@ -1,0 +1,14 @@
+.git
+.gitignore
+.env
+.env.*
+secrets/
+**/bin/
+**/obj/
+**/node_modules/
+frontend/dist/
+frontend/.vite/
+TestResults/
+*.user
+*.suo
+.vs/
