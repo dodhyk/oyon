@@ -4,6 +4,9 @@
 
 Oyon is a Data Change Detection / Data Difference Checking platform built as a **.NET 8 Modular Monolith** with a **React + TypeScript + Vite** frontend, **PostgreSQL** internal database, and **Docker Compose** containerization.
 
+> [!NOTE]
+> **Current Testing Scope:** Active end-to-end testing in the Checker UI is currently focused on **Excel (`.xlsx`/`.xls`), CSV, and TSV** file comparisons. Direct database-to-database diff testing is planned for the next testing phase.
+
 ---
 
 ## Architecture Overview
